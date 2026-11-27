@@ -64,17 +64,54 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TempGuru is an event staffing agency operating across the United States and Canada, connecting event organizers with local partner agencies to provide qualified staff for a wide range of events. The platform allows clients to request staff by specifying city, roles, dates, and headcount, while TempGuru coordinates logistics, compliance, and local partner management to ensure reliable event execution. Services include event staffing, workforce planning, and on‑site coordination, supported by a portal for both clients and staffing partners.
+TempGuru is an event staffing agency operating across the United States and Canada, connecting event organizers with local partner agencies to provide qualified staff for a wide range of events. The platform allows clients to request staff by specifying city, roles, dates, and headcount, while TempGuru coordinates logistics, compliance, and local partner management to ensure reliable event execution. Through its portal, TempGuru offers tools for staffing requests, rate indexes, and insights into regional staffing markets, supporting both corporate and private events.
 
-**Areas:** Staffing · EventManagement · US · Canada · Workforce
+**Areas:** Staffing · Event Management · US · Canada · Marketplace
 
 ## TempGuru on APIs.io
 
 Everything profiled for TempGuru is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tempguru-co/](https://apis.io/providers/tempguru-co/)** — or go straight to one of the APIs or properties below.
 
+### APIs (5)
+
+- [TempGuru Compliance API](https://apis.io/apis/tempguru-co/tempguru-co-compliance-api/) — State compliance plus published booking and procurement policies.
+- [TempGuru Discovery API](https://apis.io/apis/tempguru-co/tempguru-co-discovery-api/) — List configured market entries and event staffing roles.
+- [TempGuru Operational API](https://apis.io/apis/tempguru-co/tempguru-co-operational-api/) — Service health and metadata.
+- [TempGuru Planning API](https://apis.io/apis/tempguru-co/tempguru-co-planning-api/) — Availability lead time and per-role pricing for a specific market.
+- [TempGuru Quote Submission API](https://apis.io/apis/tempguru-co/tempguru-co-quote-submission-api/) — The API's single write operation: submit a staffing quote request for human review. Opt-in, no reservation, no payment.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TempGuru Agentic Access](https://apis.io/agentic-access/tempguru-co/tempguru-co-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AvailabilityResponse](https://apis.io/schemas/tempguru-co/tempguru-co-availability-response/)
+- [ComplianceResponse](https://apis.io/schemas/tempguru-co/tempguru-co-compliance-response/)
+- [PoliciesResponse](https://apis.io/schemas/tempguru-co/tempguru-co-policies-response/)
+- [PricingResponse](https://apis.io/schemas/tempguru-co/tempguru-co-pricing-response/)
+- [QuoteRequestConfirmation](https://apis.io/schemas/tempguru-co/tempguru-co-quote-request-confirmation/)
+- [QuoteRequestInput](https://apis.io/schemas/tempguru-co/tempguru-co-quote-request-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tempguru Co Context](https://apis.io/jsonld/tempguru-co/tempguru-co-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TempGuru API Rules](https://apis.io/rules/tempguru-co/tempguru-co-rules/)
 
 #### Security (2)
 
@@ -97,7 +134,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://help.tempguru.co/)
 - [API reference](https://tempguru.co/llms.txt)
 - [Pricing](https://tempguru.co/staffing/pricing)
-- [Support](https://tempguru.co/contact)
 - [Blog](https://tempguru.co/blog)
 - [Security](https://tempguru.co/privacy-policy)
 - [Terms of service](https://tempguru.co/terms-of-service)
@@ -105,34 +141,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 25.7** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 49.9** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 75.0 |
+| Contract quality | 58.3 |
+| Contract governance | 79.1 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 33.3 |
+| Developer ergonomics | 25.5 |
 | Access clarity | 48.5 |
 
-**Agent readiness 31.3** — agent-ready
+**Agent readiness 64.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -140,13 +176,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tempguru-co/](https://apis.io/providers/tempguru-co/).
 
